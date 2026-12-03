@@ -1,0 +1,24 @@
+{
+  "name": "Muncheese! — Cozy Meal Buddy",
+  "short_name": "Muncheese!",
+  "description": "Cozy pet companion, mealtime buddy, and playful food world.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F8F4EE",
+  "theme_color": "#F8F4EE",
+  "icons": [
+    {
+      "src": "assets/icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
